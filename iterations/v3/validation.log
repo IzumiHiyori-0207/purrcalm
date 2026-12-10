@@ -1,0 +1,8 @@
+PASS electronics, cells, carrier, motor and harness / exterior shell surface intersections = 0
+PASS added ribs and registration lips / other assemblies surface intersections = 0
+PASS tabletop components floor clearance, minimum mm 0.0
+PASS saved scenes [('00_assembled', 2000, 1500, 96), ('01_cutaway_side', 2400, 1620, 96), ('02_exploded_iso', 3000, 1820, 96), ('03_pcb_motor_closeup', 2600, 1680, 96)]
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "E:\Codex For Work\PurrCalm\iterations\v3\purrcalm_v3.blend"
+
+Blender quit

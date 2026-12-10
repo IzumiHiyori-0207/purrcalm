@@ -1,0 +1,10 @@
+BASELINE [('Brush_L_RearGuide_Socket', 'Brush_Main_Housing'), ('Brush_Main_Housing', 'Brush_R_RearGuide_Socket')]
+ADDED []
+SOLIDS {'Brush_Main_Housing': {'nonmanifold_edges': 0, 'inconsistent_winding_edges': 0, 'volume_cm3': 17.84117340568205}, 'Brush_Rounded_Slot_Manifold': {'nonmanifold_edges': 0, 'inconsistent_winding_edges': 0, 'volume_cm3': 1.9877028438836293}}
+PASS three continuous bore paths from adapter to mouth and closed perimeter gasket.
+PASS enclosure and collector closed, no new static crossings, 8.5 mm eject stroke clearance.
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "E:\Codex For Work\PurrCalm\iterations\v6\purrcalm_v6.blend"
+Read blend: "E:\Codex For Work\PurrCalm\iterations\v7\purrcalm_v7.blend"
+
+Blender quit

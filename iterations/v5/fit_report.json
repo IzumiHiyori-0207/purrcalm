@@ -1,0 +1,296 @@
+{
+  "reference_file": "E:\\Codex For Work\\PurrCalm\\iterations\\v4\\purrcalm_v4_supported_dock.blend",
+  "candidate_file": "E:\\Codex For Work\\PurrCalm\\iterations\\v5\\purrcalm_v5.blend",
+  "assembled_product_meshes": 665,
+  "exterior_checked": [
+    "Barrel_Champagne_Ring",
+    "Barrel_Rear_Acoustic_Cap",
+    "Barrel_Rear_End_Inlay",
+    "DustCup_PCTG_2_2mm",
+    "DustCup_Release_Button",
+    "PC+ABS left clamshell",
+    "PC+ABS right clamshell",
+    "Tail vent ring | 120 inclined open bores"
+  ],
+  "baseline_shell_pairs": [
+    [
+      "Barrel_Champagne_Ring",
+      "DustCup_Release_Button"
+    ],
+    [
+      "Barrel_Rear_Acoustic_Cap",
+      "Barrel_Rear_End_Inlay"
+    ],
+    [
+      "Boss gusset left 1.1",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset left 1.2",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset left 2.1",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset left 2.2",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset left 3.1",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset left 3.2",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset left 4.1",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset left 4.2",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Boss gusset right 1.1",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Boss gusset right 1.2",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Boss gusset right 2.1",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Boss gusset right 2.2",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Boss gusset right 3.1",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Boss gusset right 3.2",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Boss gusset right 4.1",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Boss gusset right 4.2",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Counterbored pilot post 01 | mounting side",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Counterbored pilot post 02 | mounting side",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted barrel stiffener",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.001",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.002",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.003",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.004",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.005",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.006",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.007",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.008",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted barrel stiffener.009",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener.001",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener.002",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener.003",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener.004",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener.005",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener.006",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Drafted grip saddle stiffener.007",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "DustCup_Front_QuickLock_Collar",
+      "DustCup_PCTG_2_2mm"
+    ],
+    [
+      "DustCup_PCTG_2_2mm",
+      "DustCup_Release_Button"
+    ],
+    [
+      "DustCup_Release_Button",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "DustCup_Release_Button",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Grip positioning boss Z86",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Grip positioning boss Z96",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Heat-set boss 01 | PC+ABS cored seat",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Heat-set boss 02 | PC+ABS cored seat",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Heat-set insert 01 | brass double knurl",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Heat-set insert 01 | brass double knurl",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "Heat-set insert 02 | brass double knurl",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Longitudinal tongue 01 | split-line register",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Longitudinal tongue 02 | split-line register",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Longitudinal tongue 03 | split-line register",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "Longitudinal tongue 04 | split-line register",
+      "PC+ABS left clamshell"
+    ],
+    [
+      "M2 shell screw 01 | low-profile flange",
+      "PC+ABS right clamshell"
+    ],
+    [
+      "PC+ABS left clamshell",
+      "Snap-fit detent 02 | lead ramp"
+    ],
+    [
+      "PC+ABS left clamshell",
+      "Snap-fit detent 03 | lead ramp"
+    ],
+    [
+      "PC+ABS left clamshell",
+      "Snap-fit detent 03 | lead ramp.001"
+    ]
+  ],
+  "new_shell_pairs": [],
+  "removed_shell_pairs": [
+    [
+      "Heat-set insert 01 | brass double knurl",
+      "PC+ABS right clamshell"
+    ]
+  ],
+  "missing_original_meshes": [],
+  "dock_surface_intersections": [],
+  "baseline_host_envelope_WLH_mm": [
+    64.0,
+    188.0,
+    167.998
+  ],
+  "host_envelope_WLH_mm": [
+    64.0,
+    188.0,
+    170.847
+  ],
+  "shell_solids": {
+    "PC+ABS left clamshell": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 29.71394253193956
+    },
+    "PC+ABS right clamshell": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 29.63975213159717
+    },
+    "DustCup_PCTG_2_2mm": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 29.01479513781259
+    },
+    "Dock_V4_Cradle_And_Base": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 212.50819165376058
+    }
+  },
+  "charge_contacts": [
+    {
+      "xy_mm": 1.1641532182693481e-07,
+      "z_mm": -8.731149137020111e-07
+    },
+    {
+      "xy_mm": 1.1641532182693481e-07,
+      "z_mm": -8.731149137020111e-07
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "path": ".gitattributes",
+    "size_bytes": 127,
+    "sha256": "3267ef4f041646a71a688a941b533eedb73aed13aed6db3f1f61f7dbc9c1a624"
+  },
+  {
+    "path": ".gitignore",
+    "size_bytes": 266,
+    "sha256": "839803598846156c21ff5f449aed32e4c4de5706a71cf55ba56ba2ae0f3a4d95"
+  },
+  {
+    "path": "_round2_explode_data.json",
+    "size_bytes": 1474,
+    "sha256": "b6694f73cdfb8b746b3f8afe994ad76c5fefd0356c41ff023449258bc51b6034"
+  },
+  {
+    "path": "_round2_explode_data.npz",
+    "size_bytes": 6793839,
+    "sha256": "5158e135dcae7ce6d1bd25844a8e57fb9a492cea59b99eeddeff4b1c815d7e2f"
+  },
+  {
+    "path": "_round2_explode_dump.py",
+    "size_bytes": 1811,
+    "sha256": "7871e812f44faaee356594407610fe8336d84f165fbeb24c442e897e5281b69c"
+  },
+  {
+    "path": "_round2_explode_map.png",
+    "size_bytes": 159897,
+    "sha256": "0a2c1250adbb91155dbca8000d4013455a718aba92cc11006499201f884bab74"
+  },
+  {
+    "path": "_round2_explode_plan.py",
+    "size_bytes": 2794,
+    "sha256": "947b2fc69295f1e924f35513f70cb96321c139c89c2b7d07af6ac28638e7ba84"
+  },
+  {
+    "path": "_round2_explode_pose.json",
+    "size_bytes": 1410,
+    "sha256": "febecb1b6b9ae265be4cae9fdf73b75bd79feb0aace2368a23a8f2a154669ff3"
+  },
+  {
+    "path": "_round2_explode_preview.png",
+    "size_bytes": 1071081,
+    "sha256": "f925059120bb5252951c3c62dc8ee544be7b72a4625fff32376da1eafbe391d7"
+  },
+  {
+    "path": "_round2_explode_preview.py",
+    "size_bytes": 1025,
+    "sha256": "ed107396fa1762ad8e267334b3f09001905935ec01abfae3f06e165f7f00f20a"
+  },
+  {
+    "path": "_round2_explode_proposed.png",
+    "size_bytes": 148975,
+    "sha256": "681f43e69866ce02b00722842b4d18209d480bcb2645ab02bebebb6b6a9e2034"
+  },
+  {
+    "path": "_round2_explode_solve.py",
+    "size_bytes": 1699,
+    "sha256": "656e8ce2623a1dc8f5a0d4126c013b3b39e2907c85dc376426224555ea7a6250"
+  },
+  {
+    "path": "_round2_micro.py",
+    "size_bytes": 12003,
+    "sha256": "3db7df9ed05d9cc523384c77a6fb78a1099de21751e297c539f0cdaf70e522f1"
+  },
+  {
+    "path": "_round2_micro_check.py",
+    "size_bytes": 1762,
+    "sha256": "907e819fbebb49542a5754cc074427df75dcf94358851611fec4d02cbad9bf3d"
+  },
+  {
+    "path": "_round2_molded.py",
+    "size_bytes": 8561,
+    "sha256": "0a5a5a4c29b1b287589abaa888f011a463bb647d4a00f306b82d316cd87841a0"
+  },
+  {
+    "path": "_round2_molded_check.py",
+    "size_bytes": 2819,
+    "sha256": "2746237f8a71d0ffd61fc878402e68c5063b33e823a961abad090b56b7d3ae14"
+  },
+  {
+    "path": "build_purrcalm_internals.py",
+    "size_bytes": 107060,
+    "sha256": "7ab280e2f006cd8ef3c85e329e3a5592dfa14a44df0bc9e102881ca062c90ff9"
+  },
+  {
+    "path": "build_purrcalm_v2.py",
+    "size_bytes": 39717,
+    "sha256": "a9a4693028b78fa0247efb66b1e2e4c20c71f87095113ba8f9674fa8fa1adb91"
+  },
+  {
+    "path": "codex_internals_prompt.txt",
+    "size_bytes": 3800,
+    "sha256": "798f0f9c6b89126baa043d57848c946d0400ed5b48fccf15e2b4bfacdd62d237"
+  },
+  {
+    "path": "docs/package_validation.json",
+    "size_bytes": 603,
+    "sha256": "f6d51634e7112569e5737448932043db176a8d6bcdf26aa6ab87ee4fe928c831"
+  },
+  {
+    "path": "docs/reference/original_handoff.md",
+    "size_bytes": 6572,
+    "sha256": "89b59a761a829d742ee84d6716c71e52f79b37e77afdcc2404624d4624ca4189"
+  },
+  {
+    "path": "docs/reference/original_modeling_brief.md",
+    "size_bytes": 6621,
+    "sha256": "2c523f36af4e9c3461cde831a2c41533f9e6c680afacf2fe460df872e570ccc3"
+  },
+  {
+    "path": "docs/reference/original_product_design.md",
+    "size_bytes": 17588,
+    "sha256": "85672da989a0d0902fc8593886032847f4ea9d8cd947ec7e0115d382dfdf663b"
+  },
+  {
+    "path": "iterations/v3/build_purrcalm_v3.py",
+    "size_bytes": 9645,
+    "sha256": "5d80dcbabf1b3a7db669b59da7a88eaaf487b5c974413e2bacdf0f03cca5c451"
+  },
+  {
+    "path": "iterations/v3/purrcalm_v3.blend",
+    "size_bytes": 31363653,
+    "sha256": "5605a3579795bb8c8fefc55f71eed262e5c4735407987739d91033a3a42982fe"
+  },
+  {
+    "path": "iterations/v3/renders/00_assembled.png",
+    "size_bytes": 9013454,
+    "sha256": "e03b05f0477c4d890e60b6a8c8b886b9ed286c8f239e3984b9c9bc858df1141c"
+  },
+  {
+    "path": "iterations/v3/renders/01_cutaway_side.png",
+    "size_bytes": 8644547,
+    "sha256": "ce6a86cb3f76fdc7202c4939f329a76ef71c841b1ab179bb6c7c50a7162a661e"
+  },
+  {
+    "path": "iterations/v3/renders/02_exploded_iso.png",
+    "size_bytes": 9276489,
+    "sha256": "b8aa1dc244e989c0ba249de556b54334ea3cc5ebf9f3054d06586d96c9ba14d4"
+  },
+  {
+    "path": "iterations/v3/renders/03_pcb_motor_closeup.png",
+    "size_bytes": 14162633,
+    "sha256": "6a6e351a30332b72f2c3dc969549667e56e58d9920d27d5d08821d9ab1bf244d"
+  },
+  {
+    "path": "iterations/v3/source/_round2_explode_pose.json",
+    "size_bytes": 1410,
+    "sha256": "febecb1b6b9ae265be4cae9fdf73b75bd79feb0aace2368a23a8f2a154669ff3"
+  },
+  {
+    "path": "iterations/v3/source/_round2_micro.py",
+    "size_bytes": 12003,
+    "sha256": "3db7df9ed05d9cc523384c77a6fb78a1099de21751e297c539f0cdaf70e522f1"
+  },
+  {
+    "path": "iterations/v3/source/_round2_molded.py",
+    "size_bytes": 8561,
+    "sha256": "0a5a5a4c29b1b287589abaa888f011a463bb647d4a00f306b82d316cd87841a0"
+  },
+  {
+    "path": "iterations/v3/source/build_purrcalm_internals.py",
+    "size_bytes": 107060,
+    "sha256": "7ab280e2f006cd8ef3c85e329e3a5592dfa14a44df0bc9e102881ca062c90ff9"
+  },
+  {
+    "path": "iterations/v3/source/build_purrcalm_v2.py",
+    "size_bytes": 39717,
+    "sha256": "a9a4693028b78fa0247efb66b1e2e4c20c71f87095113ba8f9674fa8fa1adb91"
+  },
+  {
+    "path": "iterations/v3/source/purrcalm_exterior.blend",
+    "size_bytes": 6878718,
+    "sha256": "28e5c263cd1b55d92477635f908d02e144245bb1487e234db32950484fb9d3c6"
+  },
+  {
+    "path": "iterations/v3/source/purrcalm_full_internals.blend",
+    "size_bytes": 25784488,
+    "sha256": "5df0b1dd15e5752b0aa9f907e9a5cb99d1370b281424c58170053e0641b9791e"
+  },
+  {
+    "path": "iterations/v3/source/source/purrcalm_exterior_v1.blend",
+    "size_bytes": 1699263,
+    "sha256": "f88f9b62bd95c7f17e0727dbfeb4351e6fa9789fab02b17b61830b3fd2966f20"
+  },
+  {
+    "path": "iterations/v3/validation.log",
+    "size_bytes": 559,
+    "sha256": "cd0c3e33351ea887025a2f8ebd8b3d33d14b80029eedd31001e6823f31a029f7"
+  },
+  {
+    "path": "iterations/v4/build_purrcalm_v4.py",
+    "size_bytes": 32011,
+    "sha256": "97bd63a331058f2d91d636fa200f33ebdfe79bcd612f2c1e7a9c538ded4442a4"
+  },
+  {
+    "path": "iterations/v4/fit_check.log",
+    "size_bytes": 689,
+    "sha256": "4216c97c10a25b225fccf9631376c4c2ce9909b0e5d491b69bea1317c2ac4b02"
+  },
+  {
+    "path": "iterations/v4/plot_stability.py",
+    "size_bytes": 4360,
+    "sha256": "b257dcdfd1061ea7af0dc483488f866092add6eaf4e965b4e4d358d2e971e2ce"
+  },
+  {
+    "path": "iterations/v4/purrcalm_v4_supported_dock.blend",
+    "size_bytes": 64845396,
+    "sha256": "740e72776c0937283bf0952b7a01ad620e18606188cfd31289cb66dab4c31c7a"
+  },
+  {
+    "path": "iterations/v4/renders/00_docked_hero.png",
+    "size_bytes": 2259052,
+    "sha256": "762f6a9a93616b3f4e1522e403af0523665d01f285ae4a65effae78f531e60fd"
+  },
+  {
+    "path": "iterations/v4/renders/01_docked_side.png",
+    "size_bytes": 2219945,
+    "sha256": "275dab597d4a4bfa236959394ef1c08f9cdb4a1ec83b67cfb1e6b785849e572b"
+  },
+  {
+    "path": "iterations/v4/renders/02_dock_open.png",
+    "size_bytes": 2041275,
+    "sha256": "e96395868eae104e56b6c24faa716ce4ecdbf618990b23b44a3ca3c6fd7e8e43"
+  },
+  {
+    "path": "iterations/v4/renders/03_dock_section.png",
+    "size_bytes": 2083647,
+    "sha256": "902c4950f58e342bdbc02a6e02aa5708fddbee37fe65f119b14bc0f7eb1d8470"
+  },
+  {
+    "path": "iterations/v4/renders/04_stability_check.png",
+    "size_bytes": 1048507,
+    "sha256": "163e1fb3fd95230df34fc35cd7e89dc3a81de6d8e2f48ca277c31763b2c7f2f3"
+  },
+  {
+    "path": "iterations/v4/source/exterior_geometry.py",
+    "size_bytes": 39717,
+    "sha256": "a9a4693028b78fa0247efb66b1e2e4c20c71f87095113ba8f9674fa8fa1adb91"
+  },
+  {
+    "path": "iterations/v4/source/purrcalm_v3.blend",
+    "size_bytes": 31363653,
+    "sha256": "5605a3579795bb8c8fefc55f71eed262e5c4735407987739d91033a3a42982fe"
+  },
+  {
+    "path": "iterations/v4/stability_budget.json",
+    "size_bytes": 19641,
+    "sha256": "8cd1e721bc94751f843087d1722c20bee527d7a6f0a7a36f93775787b543ca13"
+  },
+  {
+    "path": "iterations/v4/verify_dock.py",
+    "size_bytes": 3736,
+    "sha256": "6b9f348d4e9c5ec2e489a3ec4f4263d949ae4934b246a945d465233a0e462ab0"
+  },
+  {
+    "path": "iterations/v5/build_purrcalm_v5.py",
+    "size_bytes": 5444,
+    "sha256": "c671bd449290789706885fe9659a528d6b4a19960fe87f1ce59de88e572854c0"
+  },
+  {
+    "path": "iterations/v5/fit.log",
+    "size_bytes": 1870,
+    "sha256": "0a248da784a3bd96cb8ed5ba8a5b90db9afcafeac7d3bfb99b70b7fd7d98b0cc"
+  },
+  {
+    "path": "iterations/v5/fit_report.json",
+    "size_bytes": 6677,
+    "sha256": "fb9ece0b001883d5a6626373bc6ddeb6a8bbd767e874cac2faa58b3bcbc13985"
+  },
+  {
+    "path": "iterations/v5/presentation.py",
+    "size_bytes": 8082,
+    "sha256": "3b76a0e9b08a6a27ba2171371139e331ffd3d71795d25994e7fe9f6779d0755c"
+  },
+  {
+    "path": "iterations/v5/purrcalm_v5.blend",
+    "size_bytes": 69538969,
+    "sha256": "59746e30d8d4d21d70d3efb768802bae3c37e8c8935ea7dddc93e394766ca7d3"
+  },
+  {
+    "path": "iterations/v5/renders/00_docked_hero.png",
+    "size_bytes": 2258334,
+    "sha256": "e9e17b82370398e64fce6f08b34ad18e170d64277c0d801e82a9827e5ecf97e8"
+  },
+  {
+    "path": "iterations/v5/renders/01_handheld_hero.png",
+    "size_bytes": 2219669,
+    "sha256": "6789c2b762d623f85eb56d026b3bfafb99d7edc62620f7e3921bc2853e36eaad"
+  },
+  {
+    "path": "iterations/v5/renders/02_handheld_rear.png",
+    "size_bytes": 2152497,
+    "sha256": "25c141ffdd14cc49984194f08f89565b0b6166f630ecd77e6610f785e40e06b3"
+  },
+  {
+    "path": "iterations/v5/renders/03_body_comparison.png",
+    "size_bytes": 1675475,
+    "sha256": "b31780cfa569bd0c476ef4d8f546857599762965bf2e21027df54f4252006928"
+  },
+  {
+    "path": "iterations/v5/renders/04_side_profile.png",
+    "size_bytes": 2165536,
+    "sha256": "672add4f2fc60ef567679845779f4a5f3f3e2bd0401abd165c24a8fd99d7d048"
+  },
+  {
+    "path": "iterations/v5/surface_changes.json",
+    "size_bytes": 6634,
+    "sha256": "fe7e461d8e5b6aeabe29906c26598d5e84865e9388c1b153c2f1b89de911a4aa"
+  },
+  {
+    "path": "iterations/v5/verify_body.py",
+    "size_bytes": 7174,
+    "sha256": "42d8fe96f1434863ab2b62a337062314c3c5c2c942bb2a6c2924b8864e754aa9"
+  },
+  {
+    "path": "iterations/v6/build_purrcalm_v6.py",
+    "size_bytes": 5435,
+    "sha256": "b7c35a283230bfdd1a7fc3035e7a30411e4481df6a0ae535843c76ff090e8b0d"
+  },
+  {
+    "path": "iterations/v6/fit.log",
+    "size_bytes": 1805,
+    "sha256": "bd21adefebd73dd3c76000e668d54fd1f83db0e814354989220991a0c7be54d7"
+  },
+  {
+    "path": "iterations/v6/fit_report.json",
+    "size_bytes": 6581,
+    "sha256": "68aa54b8d27c0e2aeb809466f81246807d159caf9f1371d17e46d8dd4b50dab5"
+  },
+  {
+    "path": "iterations/v6/presentation.py",
+    "size_bytes": 8073,
+    "sha256": "f04cdc22e2968db8f91f40f901c0e26ce5c73dea48800d12668134a1a17d4b65"
+  },
+  {
+    "path": "iterations/v6/purrcalm_v6.blend",
+    "size_bytes": 69538520,
+    "sha256": "192e85a18eba2356917581558f1bbfb15b42c1102c2af8e604fba1b1cdfe3b42"
+  },
+  {
+    "path": "iterations/v6/renders/00_docked_hero.png",
+    "size_bytes": 2259637,
+    "sha256": "a187c751484004a635633b700fbfaf8c776eb5239399a160f9e2cf3d7b17fb97"
+  },
+  {
+    "path": "iterations/v6/renders/01_handheld_hero.png",
+    "size_bytes": 2216624,
+    "sha256": "dd9f4c903fc41034588ade6f1f29ce259105df0c609dd18f5c8f4ca47d34ddcf"
+  },
+  {
+    "path": "iterations/v6/renders/02_handheld_rear.png",
+    "size_bytes": 2153106,
+    "sha256": "158f1c99818666ea04b7a8c85f518e5ca61fb5b6d3c6965849e91a59a664a135"
+  },
+  {
+    "path": "iterations/v6/renders/03_body_comparison.png",
+    "size_bytes": 1655251,
+    "sha256": "5b8354de2c8694021f7784eca24b452c79281ac2a36da45d18b6595619304c6f"
+  },
+  {
+    "path": "iterations/v6/renders/04_side_profile.png",
+    "size_bytes": 2164766,
+    "sha256": "28f3351d547c93830953e994ac2f64731181876968766834bb0345cfbc6303cc"
+  },
+  {
+    "path": "iterations/v6/roof_check.log",
+    "size_bytes": 165,
+    "sha256": "979437401a3358ac3a91e6123676caef5c837e31b98e4170928425b7a79187f4"
+  },
+  {
+    "path": "iterations/v6/surface_changes.json",
+    "size_bytes": 6640,
+    "sha256": "c903e11543329722a7c1f71c78486a8f4168428849ad1959e2423558c0a72661"
+  },
+  {
+    "path": "iterations/v7/assembly_fit.json",
+    "size_bytes": 1017,
+    "sha256": "5282b59fdd8d5683c0b1f10a1df2852c9b5024962b7b0fd3c8e15bf76f47148c"
+  },
+  {
+    "path": "iterations/v7/assembly_fit.log",
+    "size_bytes": 471,
+    "sha256": "f41c6c0038ed4cff213d6d4398cf812e3e072c5ed18112e293d93fd07fe729d4"
+  },
+  {
+    "path": "iterations/v7/build_purrcalm_v7.py",
+    "size_bytes": 10412,
+    "sha256": "4d51182b575c85c3250e6d2d8c6fae1e29368c6674609c68d0dee3f99833640b"
+  },
+  {
+    "path": "iterations/v7/debug_intersections.py",
+    "size_bytes": 1171,
+    "sha256": "66bbb7c3be0277a875aa4151056cef319b2d9b1abca330abf5098e1f49e3ea95"
+  },
+  {
+    "path": "iterations/v7/fit.log",
+    "size_bytes": 776,
+    "sha256": "ff122d5e6ff6efbcc387625fa162498d76bc949b71e1dbcd9ee1fa742284bc05"
+  },
+  {
+    "path": "iterations/v7/inlet_design.json",
+    "size_bytes": 1269,
+    "sha256": "49154ab4d71227d1ed9977489579c1b4bb91ad748c9130572671e3dc7f1041d0"
+  },
+  {
+    "path": "iterations/v7/inlet_fit.json",
+    "size_bytes": 549,
+    "sha256": "b76b0c49931ccf90baa1992cfa2f978e5084166f91b3cfe15c6aa4f271b3821d"
+  },
+  {
+    "path": "iterations/v7/presentation.py",
+    "size_bytes": 9377,
+    "sha256": "d11c33b0d7063be191d8509d0fcd1ae2558804b4a369a88671fbf70cb08f0e09"
+  },
+  {
+    "path": "iterations/v7/purrcalm_v7.blend",
+    "size_bytes": 81900364,
+    "sha256": "acd36bdf47d3ab3a2d5f6f0de245a4c80d7d77b2f5fd8a344262222c3d9f9e55"
+  },
+  {
+    "path": "iterations/v7/renders/01_handheld_hero.png",
+    "size_bytes": 2217907,
+    "sha256": "e39445e3446480f0bd25111255d6f042c837db581b9cbd3bceaee9f48edde9b9"
+  },
+  {
+    "path": "iterations/v7/renders/02_handheld_rear.png",
+    "size_bytes": 2153517,
+    "sha256": "f33f0e59d76d631167bfc7c6baa15d73420bc53b973edee4fc5cb0997bd40a00"
+  },
+  {
+    "path": "iterations/v7/renders/03_inlet_comparison.png",
+    "size_bytes": 2529064,
+    "sha256": "e83168903d1546240048889f6d277c6927f0783c77a2cf2bc8ec979a273e4b3c"
+  },
+  {
+    "path": "iterations/v7/renders/05_inlet_detail.png",
+    "size_bytes": 2106848,
+    "sha256": "a1f58782b46064dd089f55b5a38093c1b893e8aa5375ea9879df579ae57cef7f"
+  },
+  {
+    "path": "iterations/v7/renders/06_inlet_section.png",
+    "size_bytes": 2010523,
+    "sha256": "d23d4f496f5300fc9cc73595ae775ad29d6480d03ea2c81ba5ef4bb59d8b4dbe"
+  },
+  {
+    "path": "iterations/v7/section_area_check.log",
+    "size_bytes": 205,
+    "sha256": "34d5e711c56a11224b19360b742b7a181938d142f04184249df177f9f005f73e"
+  },
+  {
+    "path": "iterations/v7/verify_assembly.py",
+    "size_bytes": 1495,
+    "sha256": "6290aead1cbd9d4a8dbbcd60a0377e7bce3ea9ba065e093eb0537160694ebcf9"
+  },
+  {
+    "path": "iterations/v7/verify_inlet.py",
+    "size_bytes": 4303,
+    "sha256": "d3b0cdbe4b75bf2ef819264a383c46e110455d06ba437f429dad3ae88db8a547"
+  },
+  {
+    "path": "iterations/v8/build_purrcalm_v8.py",
+    "size_bytes": 38509,
+    "sha256": "a27314c904b8ba5eb17c42894601c40a155005cd597e796ef24c378de44416aa"
+  },
+  {
+    "path": "iterations/v8/purrcalm_v8.blend",
+    "size_bytes": 88165125,
+    "sha256": "93813d4aabeff8585f319adce7271dcb9adfcd843dcb5cb3212a6a7c372a2330"
+  },
+  {
+    "path": "iterations/v8/renders/01_hero.png",
+    "size_bytes": 3556783,
+    "sha256": "7279679f0c63741005b9ab9206329e5dc007390405809efd2995b68d7abcc208"
+  },
+  {
+    "path": "iterations/v8/renders/02_rear.png",
+    "size_bytes": 3486800,
+    "sha256": "a10d7b697a58e4b77869822fdb031e18153d5764f259ad13db6a99e254e37cca"
+  },
+  {
+    "path": "iterations/v8/renders/03_side.png",
+    "size_bytes": 3515005,
+    "sha256": "5d55737e0505380a4d39c0f1e33e6e72acc77ff8b6e851cf97d0fa938af3dde1"
+  },
+  {
+    "path": "iterations/v8/renders/04_brush_detail.png",
+    "size_bytes": 3336959,
+    "sha256": "22529c87d250fec4dcf2edae4e687c685159457e95a9da688fc3bbd6f37f55a4"
+  },
+  {
+    "path": "iterations/v8/renders/05_hand_scale.png",
+    "size_bytes": 3526645,
+    "sha256": "e9cece5694868e4b4ea906cf3be597cde520b7cade59ea04eed98c2f5d13c24d"
+  },
+  {
+    "path": "iterations/v8/renders/06_v7_vs_v8.png",
+    "size_bytes": 5035210,
+    "sha256": "0aba5d6718213ff5401977842b0f89eeccb7ec6c664302bb2c778fd44f5b9ef4"
+  },
+  {
+    "path": "purrcalm_exterior.blend",
+    "size_bytes": 6878718,
+    "sha256": "28e5c263cd1b55d92477635f908d02e144245bb1487e234db32950484fb9d3c6"
+  },
+  {
+    "path": "purrcalm_full_internals.blend",
+    "size_bytes": 25784488,
+    "sha256": "5df0b1dd15e5752b0aa9f907e9a5cb99d1370b281424c58170053e0641b9791e"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 9949,
+    "sha256": "ab7fafd21074f98c1afd1331f18c73ae4f28b75ac3b51192a65f33225ff26078"
+  },
+  {
+    "path": "renders/01_hero_34.png",
+    "size_bytes": 1085066,
+    "sha256": "4e6bae9d5df4db32e4abaeb37fcf5e96a9506f95697ebb9e8edbc67726e84028"
+  },
+  {
+    "path": "renders/02_side_profile.png",
+    "size_bytes": 1078625,
+    "sha256": "dc817458ee57e9c5214d68a1ab189c290c5b00ae1e6f56daa20ef162a3d66df9"
+  },
+  {
+    "path": "renders/03_rear_34_detail.png",
+    "size_bytes": 1065665,
+    "sha256": "71168a8ec9704a11829b921f1853488194f4bfb58af198d872fb15036b3afc13"
+  },
+  {
+    "path": "renders/04_front_brush.png",
+    "size_bytes": 1139183,
+    "sha256": "4551048eb390f9c65e467592a4478903cd763550c16b9a5ed3e806ed5aaba984"
+  },
+  {
+    "path": "renders_internals/01_cutaway_side.png",
+    "size_bytes": 3275644,
+    "sha256": "246580e29a14e89f9310b6a7a5379c5725e41e1558f0a3a93d26cd15b2dbbeb2"
+  },
+  {
+    "path": "renders_internals/02_exploded_iso.png",
+    "size_bytes": 4211064,
+    "sha256": "fe4a237065037d86f5281795c3bd3472f601261fc3579927f10663ba9a5807b0"
+  },
+  {
+    "path": "renders_internals/03_pcb_motor_closeup.png",
+    "size_bytes": 2840384,
+    "sha256": "47c12cb526a98767b3caa3aa755d902e2cb7a41c00c24210eedded06fce14acd"
+  },
+  {
+    "path": "requirements.txt",
+    "size_bytes": 20,
+    "sha256": "f5b63311bc1cb061e68cc6c0416e7bc7e7e6fb46e76797aaed9d571dea88f479"
+  },
+  {
+    "path": "source/purrcalm_exterior_v1.blend",
+    "size_bytes": 1699263,
+    "sha256": "f88f9b62bd95c7f17e0727dbfeb4351e6fa9789fab02b17b61830b3fd2966f20"
+  }
+]

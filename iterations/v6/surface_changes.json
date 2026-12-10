@@ -1,0 +1,262 @@
+[
+  {
+    "object": "Boss gusset left 1.1",
+    "maximum_vertex_movement_mm": 0.004
+  },
+  {
+    "object": "Boss gusset left 1.2",
+    "maximum_vertex_movement_mm": 0.035
+  },
+  {
+    "object": "Boss gusset left 2.1",
+    "maximum_vertex_movement_mm": 0.031
+  },
+  {
+    "object": "Boss gusset left 2.2",
+    "maximum_vertex_movement_mm": 0.036
+  },
+  {
+    "object": "Boss gusset left 3.1",
+    "maximum_vertex_movement_mm": 0.041
+  },
+  {
+    "object": "Boss gusset left 3.2",
+    "maximum_vertex_movement_mm": 0.007
+  },
+  {
+    "object": "Boss gusset left 4.1",
+    "maximum_vertex_movement_mm": 0.072
+  },
+  {
+    "object": "Boss gusset left 4.2",
+    "maximum_vertex_movement_mm": 0.068
+  },
+  {
+    "object": "Boss gusset right 1.1",
+    "maximum_vertex_movement_mm": 0.004
+  },
+  {
+    "object": "Boss gusset right 1.2",
+    "maximum_vertex_movement_mm": 0.035
+  },
+  {
+    "object": "Boss gusset right 2.1",
+    "maximum_vertex_movement_mm": 0.031
+  },
+  {
+    "object": "Boss gusset right 2.2",
+    "maximum_vertex_movement_mm": 0.036
+  },
+  {
+    "object": "Boss gusset right 3.1",
+    "maximum_vertex_movement_mm": 0.041
+  },
+  {
+    "object": "Boss gusset right 3.2",
+    "maximum_vertex_movement_mm": 0.007
+  },
+  {
+    "object": "Boss gusset right 4.1",
+    "maximum_vertex_movement_mm": 0.072
+  },
+  {
+    "object": "Boss gusset right 4.2",
+    "maximum_vertex_movement_mm": 0.068
+  },
+  {
+    "object": "Counterbored pilot post 01 | mounting side",
+    "maximum_vertex_movement_mm": 0.039
+  },
+  {
+    "object": "Counterbored pilot post 02 | mounting side",
+    "maximum_vertex_movement_mm": 0.035
+  },
+  {
+    "object": "Counterbored pilot post 03 | mounting side",
+    "maximum_vertex_movement_mm": 0.046
+  },
+  {
+    "object": "Counterbored pilot post 04 | mounting side",
+    "maximum_vertex_movement_mm": 0.064
+  },
+  {
+    "object": "Drafted barrel stiffener",
+    "maximum_vertex_movement_mm": 0.828
+  },
+  {
+    "object": "Drafted barrel stiffener.001",
+    "maximum_vertex_movement_mm": 1.748
+  },
+  {
+    "object": "Drafted barrel stiffener.002",
+    "maximum_vertex_movement_mm": 2.084
+  },
+  {
+    "object": "Drafted barrel stiffener.003",
+    "maximum_vertex_movement_mm": 1.438
+  },
+  {
+    "object": "Drafted barrel stiffener.004",
+    "maximum_vertex_movement_mm": 0.359
+  },
+  {
+    "object": "Drafted barrel stiffener.005",
+    "maximum_vertex_movement_mm": 0.828
+  },
+  {
+    "object": "Drafted barrel stiffener.006",
+    "maximum_vertex_movement_mm": 1.748
+  },
+  {
+    "object": "Drafted barrel stiffener.007",
+    "maximum_vertex_movement_mm": 2.084
+  },
+  {
+    "object": "Drafted barrel stiffener.008",
+    "maximum_vertex_movement_mm": 1.438
+  },
+  {
+    "object": "Drafted barrel stiffener.009",
+    "maximum_vertex_movement_mm": 0.359
+  },
+  {
+    "object": "Drafted grip saddle stiffener.003",
+    "maximum_vertex_movement_mm": 0.034
+  },
+  {
+    "object": "Drafted grip saddle stiffener.007",
+    "maximum_vertex_movement_mm": 0.034
+  },
+  {
+    "object": "DustCup_PCTG_2_2mm",
+    "maximum_vertex_movement_mm": 1.107
+  },
+  {
+    "object": "DustCup_PCTG_2_2mm | cutaway",
+    "maximum_vertex_movement_mm": 1.107
+  },
+  {
+    "object": "Grip positioning boss Z86",
+    "maximum_vertex_movement_mm": 0.099
+  },
+  {
+    "object": "Grip positioning boss Z96",
+    "maximum_vertex_movement_mm": 0.117
+  },
+  {
+    "object": "Heat-set boss 01 | PC+ABS cored seat",
+    "maximum_vertex_movement_mm": 0.039
+  },
+  {
+    "object": "Heat-set boss 01 | PC+ABS cored seat | cutaway",
+    "maximum_vertex_movement_mm": 0.039
+  },
+  {
+    "object": "Heat-set boss 02 | PC+ABS cored seat",
+    "maximum_vertex_movement_mm": 0.035
+  },
+  {
+    "object": "Heat-set boss 03 | PC+ABS cored seat",
+    "maximum_vertex_movement_mm": 0.046
+  },
+  {
+    "object": "Heat-set boss 03 | PC+ABS cored seat | cutaway",
+    "maximum_vertex_movement_mm": 0.017
+  },
+  {
+    "object": "Heat-set boss 04 | PC+ABS cored seat",
+    "maximum_vertex_movement_mm": 0.064
+  },
+  {
+    "object": "Heat-set insert 01 | brass double knurl",
+    "maximum_vertex_movement_mm": 0.02
+  },
+  {
+    "object": "Heat-set insert 01 | internal thread crest",
+    "maximum_vertex_movement_mm": 0.016
+  },
+  {
+    "object": "Heat-set insert 02 | brass double knurl",
+    "maximum_vertex_movement_mm": 0.017
+  },
+  {
+    "object": "Heat-set insert 02 | internal thread crest",
+    "maximum_vertex_movement_mm": 0.015
+  },
+  {
+    "object": "Heat-set insert 03 | brass double knurl",
+    "maximum_vertex_movement_mm": 0.012
+  },
+  {
+    "object": "Heat-set insert 03 | internal thread crest",
+    "maximum_vertex_movement_mm": 0.009
+  },
+  {
+    "object": "Heat-set insert 04 | brass double knurl",
+    "maximum_vertex_movement_mm": 0.027
+  },
+  {
+    "object": "Heat-set insert 04 | internal thread crest",
+    "maximum_vertex_movement_mm": 0.024
+  },
+  {
+    "object": "Longitudinal tongue 01 | split-line register",
+    "maximum_vertex_movement_mm": 0.282
+  },
+  {
+    "object": "Longitudinal tongue 02 | split-line register",
+    "maximum_vertex_movement_mm": 0.332
+  },
+  {
+    "object": "Longitudinal tongue 03 | split-line register",
+    "maximum_vertex_movement_mm": 0.279
+  },
+  {
+    "object": "Longitudinal tongue 04 | split-line register",
+    "maximum_vertex_movement_mm": 0.089
+  },
+  {
+    "object": "M2 shell screw 01 | low-profile flange",
+    "maximum_vertex_movement_mm": 0.024
+  },
+  {
+    "object": "M2 shell screw 02 | low-profile flange",
+    "maximum_vertex_movement_mm": 0.028
+  },
+  {
+    "object": "M2 shell screw 03 | low-profile flange",
+    "maximum_vertex_movement_mm": 0.031
+  },
+  {
+    "object": "M2 shell screw 04 | low-profile flange",
+    "maximum_vertex_movement_mm": 0.055
+  },
+  {
+    "object": "PC+ABS left clamshell",
+    "maximum_vertex_movement_mm": 2.084
+  },
+  {
+    "object": "PC+ABS left clamshell | cutaway",
+    "maximum_vertex_movement_mm": 2.084
+  },
+  {
+    "object": "PC+ABS right clamshell",
+    "maximum_vertex_movement_mm": 2.084
+  },
+  {
+    "object": "PC+ABS right clamshell | exploded",
+    "maximum_vertex_movement_mm": 2.084
+  },
+  {
+    "object": "Snap-fit detent 02 | lead ramp",
+    "maximum_vertex_movement_mm": 0.338
+  },
+  {
+    "object": "Snap-fit detent 03 | lead ramp",
+    "maximum_vertex_movement_mm": 0.353
+  },
+  {
+    "object": "Snap-fit detent 03 | lead ramp.001",
+    "maximum_vertex_movement_mm": 0.158
+  }
+]

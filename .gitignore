@@ -1,0 +1,16 @@
+# Editable models are distributed in the release archive.
+*.blend
+*.blend1
+*.blend2
+*.zip
+__pycache__/
+*.pyc
+preview/
+_preview/
+*.log
+!**/fit.log
+!**/assembly_fit.log
+!**/fit_check.log
+!**/validation.log
+!**/roof_check.log
+!**/section_area_check.log

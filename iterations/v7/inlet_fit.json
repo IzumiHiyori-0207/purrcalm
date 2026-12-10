@@ -1,0 +1,25 @@
+{
+  "baseline_intersections": [
+    [
+      "Brush_L_RearGuide_Socket",
+      "Brush_Main_Housing"
+    ],
+    [
+      "Brush_Main_Housing",
+      "Brush_R_RearGuide_Socket"
+    ]
+  ],
+  "added_intersections": [],
+  "solids": {
+    "Brush_Main_Housing": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 17.84117340568205
+    },
+    "Brush_Rounded_Slot_Manifold": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 1.9877028438836293
+    }
+  }
+}

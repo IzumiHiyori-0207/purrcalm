@@ -1,0 +1,21 @@
+{
+  "current_version": "v8",
+  "date": "2026-12-10",
+  "source_files_copied": 103,
+  "all_copied_source_hashes_match": true,
+  "python_files_parsed": 30,
+  "blend_files": 13,
+  "image_files": 40,
+  "v8_external_dependencies": {
+    "linked_libraries": [],
+    "external_images": [],
+    "external_fonts": []
+  },
+  "dependency_addition": "iterations/v3/source/source/purrcalm_exterior_v1.blend copied from source/purrcalm_exterior_v1.blend for V3's historical importer",
+  "excluded": [
+    "cache",
+    "temporary preview folders",
+    "render process logs",
+    "empty files"
+  ]
+}

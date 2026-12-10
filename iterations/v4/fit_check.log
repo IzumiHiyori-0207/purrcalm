@@ -1,0 +1,12 @@
+PASS handle, electronics and body / dock solids and pads have no surface intersections.
+PASS charging contact alignment, height residual mm 0.0
+PASS charging contact alignment, height residual mm 0.0
+PASS closed positive-volume solid Dock_V4_Cradle_And_Base
+PASS closed positive-volume solid PC+ABS left clamshell
+PASS closed positive-volume solid PC+ABS right clamshell
+PASS static support-budget margins for the stated assumed mass and center ranges.
+Physical mass, force, wear and slip tests remain unperformed.
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "E:\Codex For Work\PurrCalm\iterations\v4\purrcalm_v4_supported_dock.blend"
+
+Blender quit

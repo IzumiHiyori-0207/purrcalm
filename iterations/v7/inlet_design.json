@@ -1,0 +1,28 @@
+{
+  "throat_width_height_mm": [
+    54,
+    5.5
+  ],
+  "entry_radius_mm": 1.1,
+  "front_visible_opening_mm": [
+    56.2,
+    7.7
+  ],
+  "central_constant_height_span_mm": 48.5,
+  "throat_area_mm2": 290.5082944427728,
+  "previous_throat_area_mm2": 192.55263537309875,
+  "area_increase_percent": 50.87214666258435,
+  "minimum_centerline_normal_projected_section_estimate_mm2": 290.02547640628904,
+  "section_estimate_method": "Station polygon area projected normal to local centerline tangent. Geometric screening, not a flow solution.",
+  "same_flow_mean_velocity_ratio": 0.662812866470598,
+  "insert_wall_nominal_mm": 0.95,
+  "insert_radial_clearance_mm": 0.12,
+  "inlet_gasket": "Continuous elastomer ring, 0.01 mm nominal contact interference per face; prototype sealing validation required.",
+  "geometry_basis": "Existing adapter and bristle mechanism, smooth slot-to-oval collector.",
+  "limitations": [
+    "Fan pressure-flow curve is absent. Flow rate and pressure loss are unverified.",
+    "No CFD, flow-uniformity measurement, clogging or animal-use testing performed.",
+    "Slot dimensions are an engineering prototype starting point."
+  ],
+  "reference": "https://handbook.ashrae.org/Handbooks/A15/IP/a15_ch32/a15_ch32_ip.aspx"
+}

@@ -1,0 +1,21 @@
+Inspecting E:\Codex For Work\PurrCalm\iterations\v4\purrcalm_v4_supported_dock.blend
+Inspecting E:\Codex For Work\PurrCalm\iterations\v5\purrcalm_v5.blend
+reference_file E:\Codex For Work\PurrCalm\iterations\v4\purrcalm_v4_supported_dock.blend
+candidate_file E:\Codex For Work\PurrCalm\iterations\v5\purrcalm_v5.blend
+assembled_product_meshes 665
+exterior_checked ['Barrel_Champagne_Ring', 'Barrel_Rear_Acoustic_Cap', 'Barrel_Rear_End_Inlay', 'DustCup_PCTG_2_2mm', 'DustCup_Release_Button', 'PC+ABS left clamshell', 'PC+ABS right clamshell', 'Tail vent ring | 120 inclined open bores']
+baseline_shell_pairs 57
+new_shell_pairs []
+removed_shell_pairs [('Heat-set insert 01 | brass double knurl', 'PC+ABS right clamshell')]
+missing_original_meshes []
+dock_surface_intersections []
+baseline_host_envelope_WLH_mm [64.0, 188.0, 167.998]
+host_envelope_WLH_mm [64.0, 188.0, 170.847]
+shell_solids {'PC+ABS left clamshell': {'nonmanifold_edges': 0, 'inconsistent_winding_edges': 0, 'volume_cm3': 29.71394253193956}, 'PC+ABS right clamshell': {'nonmanifold_edges': 0, 'inconsistent_winding_edges': 0, 'volume_cm3': 29.63975213159717}, 'DustCup_PCTG_2_2mm': {'nonmanifold_edges': 0, 'inconsistent_winding_edges': 0, 'volume_cm3': 29.01479513781259}, 'Dock_V4_Cradle_And_Base': {'nonmanifold_edges': 0, 'inconsistent_winding_edges': 0, 'volume_cm3': 212.50819165376058}}
+charge_contacts [{'xy_mm': 1.1641532182693481e-07, 'z_mm': -8.731149137020111e-07}, {'xy_mm': 1.1641532182693481e-07, 'z_mm': -8.731149137020111e-07}]
+PASS no additional crossing object pairs, seated dock fit, charging alignment and shell manifold checks.
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+Read blend: "E:\Codex For Work\PurrCalm\iterations\v4\purrcalm_v4_supported_dock.blend"
+Read blend: "E:\Codex For Work\PurrCalm\iterations\v5\purrcalm_v5.blend"
+
+Blender quit

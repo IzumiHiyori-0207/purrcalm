@@ -1,0 +1,42 @@
+{
+  "new_body_intersections": [],
+  "missing_original_components": [],
+  "dock_intersections": [],
+  "charge_alignment": [
+    {
+      "xy_mm": 1.1641532182693481e-07,
+      "z_mm": -8.731149137020111e-07
+    },
+    {
+      "xy_mm": 1.1641532182693481e-07,
+      "z_mm": -8.731149137020111e-07
+    }
+  ],
+  "host_envelope_WLH_mm": [
+    64.009,
+    188.0,
+    167.998
+  ],
+  "topology": {
+    "PC+ABS left clamshell": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 29.661794541046874
+    },
+    "PC+ABS right clamshell": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 29.57457759305303
+    },
+    "DustCup_PCTG_2_2mm": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 29.699215834817867
+    },
+    "Dock_V4_Cradle_And_Base": {
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "volume_cm3": 212.50819165376058
+    }
+  }
+}
